@@ -145,8 +145,6 @@ The advanced prompt provides detailed instructions about the space environment, 
 
 **Prompt Used:** Advanced Creative Prompt.
 
-**File Name:** Space_Exploration.mp4
-
 **Generated Output:** 
 
 https://github.com/user-attachments/assets/7339f4e2-7547-4b46-a4c7-64a15f51d994
